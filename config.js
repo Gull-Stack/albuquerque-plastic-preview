@@ -17,7 +17,7 @@ const CONFIG = {
     doctorCredentials: "MD, DDS",
     doctorTitle: "Board-Certified Plastic Surgeon",
     doctorBio: "Dr. Loutfy has earned both a medical and dental degree and has had extensive surgical training including general surgery, oral and maxillofacial surgery, as well as plastic surgery. This unique combination of education and surgical experiences gives Dr. Loutfy an opportunity to treat each patient with individualized artistic care. Named 'Best Cosmetic Surgeon' by Albuquerque Journal readers.",
-    doctorImage: "images/doctor-placeholder.jpg",
+    doctorImage: "images/doctor-portrait.png",
     
     // Practice Stats
     yearsExperience: "30+",
